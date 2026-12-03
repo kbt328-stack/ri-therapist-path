@@ -1,0 +1,11 @@
+# ri-therapist-path
+
+> A one-page, visual guide to becoming a licensed therapist in Rhode Island, made for Melissa. It covers the three license roads (LMHC, LMFT, LICSW), the level-by-level steps, time and hour requirements, an hours calculator, a saved checklist, and in-state schools.
+
+## Site
+
+- [index.html](index.html): the entire page; all content, styles and scripts
+
+## Docs
+
+- [README.md](README.md): what the project is and where its facts come from
